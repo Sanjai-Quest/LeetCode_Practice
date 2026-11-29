@@ -5,6 +5,11 @@ import java.util.List;
 
 public class KClosestElements {
 
+    /*
+    Time complexity: O(log(n − k + 1) + k)
+    Space complexity: O(k) for the returned list, O(1) auxiliary space.
+     */
+
     static List<Integer> findClosestElement(int[] arr, int k, int x) {
         int left = 0, right = arr.length - k;
         while(left < right) {
